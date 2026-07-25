@@ -1,0 +1,17 @@
+[33mcommit 4c5eb5651b228c39e8f2ba05ee27f26882d3f3df[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Tanner Gibson <tannergibson.dev@gmail.com>
+Date:   Fri Jul 24 21:19:01 2026 -0700
+
+    Edit README.md and hello_world.txt
+
+[33mcommit 9c3de0d533c448864c482670f042cbe33c7210c1[m
+Author: Tanner Gibson <tannergibson.dev@gmail.com>
+Date:   Fri Jul 24 21:06:14 2026 -0700
+
+    Add hello_world.txt
+
+[33mcommit 63dd390dc40155c6b8b44400c8538f256d083a75[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Tannergibsondev <308578373+Tannergibsondev@users.noreply.github.com>
+Date:   Fri Jul 24 20:57:21 2026 -0700
+
+    Initial commit
